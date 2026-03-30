@@ -1,0 +1,452 @@
+[
+  {
+    "name": "砚台制作技艺",
+    "category": "传统技艺",
+    "english_name": "Helan Ink stone Carving",
+    "pinyin": "yàn tāi zhì zuò jì yì",
+    "origin": "银川市",
+    "description": "贺兰石结构细密均匀，质地细腻，刚柔相济，有豆绿、深紫两色叠加，中间还镶有石眼、玉带、云纹、眉子等形成各种象形图案，故制砚艺人都注重运用“俏彩”雕刻图案。贺兰石砚具有发墨快，墨汁细，不损笔毫等特点。贺兰石砚具有极高的艺术价值，清末就有“一端二歙三贺兰”的说法。西夏区",
+    "inheritor": "卢锁忠等"
+  },
+  {
+    "name": "泥哇呜",
+    "category": "传统音乐",
+    "english_name": "Niwawu (Hui Folk Clay Ocarina)",
+    "pinyin": "ní wa wū",
+    "origin": "宁夏",
+    "description": "它由土制乐器演变而来，因其用胶泥制成，两孔吹奏出的音调近似“哇”和“呜”， 故名“泥哇呜”。泥哇呜是宁夏较为流行的一种吹奏乐器，用黄胶泥制成，形状各异。宁夏，杨达吾德",
+    "inheritor": "杨达吾德"
+  },
+  {
+    "name": "宁夏回族刺绣",
+    "category": "传统美术",
+    "english_name": "Hui Ethnic Embroidery",
+    "pinyin": "níng xià huí zú cì xiù",
+    "origin": "宁夏",
+    "description": "宁夏刺绣施针、用线、配色不拘一格，既讲求实用，又富于美感，充分表现原始风格的自然与拙朴之美，集中华文化与地域文化与一体。其图案淳朴、色彩艳丽，构图简洁、造型夸张，体现出鲜明的北方粗犷质朴的艺术特征。宁夏",
+    "inheritor": "李夏音"
+  },
+  {
+    "name": "枸杞酿酒",
+    "category": "传统技艺",
+    "english_name": "Goji Berry Wine Brewing",
+    "pinyin": "gǒu qǐ niàng jiǔ",
+    "origin": "中宁县",
+    "description": "该技艺以中宁枸杞为核心原料，通过传统熬制方法提取有效成分，形成具有药用价值的浓缩膏体",
+    "inheritor": "张伟中"
+  },
+  {
+    "name": "皮影戏",
+    "category": "传统戏剧",
+    "english_name": "Chinese Shadow Puppetry",
+    "pinyin": "pí yǐng xì",
+    "origin": "宁夏",
+    "description": "它用灯光把兽皮或纸板做成的人物剪影照射在白色的影幕上，配合音乐、唱白以表演故事的民间戏剧形式。宁夏赵增涛等",
+    "inheritor": "赵增涛等"
+  },
+  {
+    "name": "口弦演奏",
+    "category": "传统音乐",
+    "english_name": "Jew's Harp Performance",
+    "pinyin": "kǒu xián yǎn zòu",
+    "origin": "固原市",
+    "description": "“口弦”是宁夏民间流行的一种小型弹拨乐器， 口弦没有明显的音调，主要通过口型、气流、节奏来表达喜怒哀乐等感情。马兰花等",
+    "inheritor": "马兰花等"
+  },
+  {
+    "name": "花儿",
+    "category": "传统音乐",
+    "english_name": "Hua'er (Hui Folk Mountain Songs)",
+    "pinyin": "huā ér",
+    "origin": "海原县",
+    "description": "又名“少年” 花儿是广泛流传于甘、青、宁及新疆四省区的回、汉、土、东乡、保安、撒拉、藏、裕固等8个民族，并一律使用当地汉语方言，只能在村寨以外歌唱的山歌品种",
+    "inheritor": "马汉东等"
+  },
+  {
+    "name": "宁夏小曲",
+    "category": "曲艺",
+    "english_name": "Ningxia Xiaoqu Folk Art",
+    "pinyin": "níng xià xiǎo qǔ",
+    "origin": "银川市",
+    "description": ": Oral Traditions  Performing Arts 宁夏小曲是在宁夏回族自治区以及永宁县、贺兰县等地汉族、回族、满族等各族民众中流传的曲艺表演形式，俗称“小曲子”，又称“宁夏说书”。 徐明智等",
+    "inheritor": "徐明智等"
+  },
+  {
+    "name": "回族服饰",
+    "category": "民俗",
+    "english_name": "Hui Ethnic Costume",
+    "pinyin": "huí zú fú shì",
+    "origin": "吴忠市",
+    "description": "回族服饰具有鲜明的民族特色，主要有坎肩、戴斯达尔、麦赛海袜、准白、礼拜帽、盖头等。是回族宗教信仰、生存环境、文化活动的生动写照，也是回族文化传承的重要载体",
+    "inheritor": "-"
+  },
+  {
+    "name": "黄羊钱鞭",
+    "category": "传统舞蹈",
+    "english_name": "Huangyang Money Whip Dance",
+    "pinyin": "huáng yáng qián biān",
+    "origin": "中宁县",
+    "description": "黄羊钱鞭是集武术与舞蹈于一体，既健体又益智的民间舞蹈艺术形式。 刘自寿等",
+    "inheritor": "刘自寿等"
+  },
+  {
+    "name": "宁夏民间故事",
+    "category": "其他",
+    "english_name": "Ningxia Folk Tales",
+    "pinyin": "níng xià mín jiān gù shì",
+    "origin": "泾源县",
+    "description": "是回族民众集体创作、世代相传民间文学表现形式。有幻想故事、生活故事、寓言故事、笑话故事、动物故事等。这些故事既有曲折动人的故事，又有正义战胜邪恶的鲜明主题，共同描绘了回族风情的五彩画卷。 王文清",
+    "inheritor": "王文清"
+  },
+  {
+    "name": "婚俗",
+    "category": "民俗",
+    "english_name": "Hui Ethnic Wedding Customs",
+    "pinyin": "hūn sú",
+    "origin": "宁夏",
+    "description": "婚姻大事进入婚礼议事日程，有提亲、看家道、相亲、道喜、娶亲、念尼卡哈、摆宴席、耍公婆、闹洞房、认大小、回门等程序。它不但是穆斯林信众人生礼仪的一部分，也是多民族风俗结合的产物。宁夏",
+    "inheritor": "-"
+  },
+  {
+    "name": "砖雕",
+    "category": "传统美术",
+    "english_name": "Brick Carving",
+    "pinyin": "zhuān diāo",
+    "origin": "固原市",
+    "description": "固原砖雕是从汉代画像石演变而来，用凿子和刨子 在青砖上雕刻出各种形态图案题材的一种传统美术表现形式",
+    "inheritor": "马风章等"
+  },
+  {
+    "name": "杨氏家庭泥塑",
+    "category": "传统美术",
+    "english_name": "Clay Sculpture",
+    "pinyin": "ní sù ， yáng shì jiā tíng ní sù",
+    "origin": "隆德县",
+    "description": "制作过程较为复杂，有配料、酿泥、造像、敷彩等二十多道工序，其间需使用圆雕、浮雕、透雕等多种方法。成品以精美取胜，色泽鲜艳，造型夸张，成为隆德地区民间艺术的首要代表。杨氏家庭泥塑内含丰富，善于通过艺术化的偶像造型表达宗教理想和生活情感。 杨佳年",
+    "inheritor": "杨佳年"
+  },
+  {
+    "name": "羊羔酒酿造技艺",
+    "category": "传统技艺",
+    "english_name": "Lamb Wine Brewing Craft",
+    "pinyin": "yáng gāo jiǔ niàng zào jì yì",
+    "origin": "灵武市",
+    "description": "羊羔酒是精选宁夏本地优质的滩羊羔肉，清洗蒸煮后加入秘制酒曲自然发酵，并分批次加入香仁、枸杞、灵武长枣、中药等辅料。：唐世俊等",
+    "inheritor": "唐世俊等"
+  },
+  {
+    "name": "回族剪纸",
+    "category": "传统美术",
+    "english_name": "Hui Ethnic Paper-Cutting",
+    "pinyin": "huí zú jiǎn zhǐ",
+    "origin": "固原市",
+    "description": "宁夏是回族剪纸的流布区域之一，这一以回族妇女为传承主体的民间美术形式，是回汉民族文化融合的生动见证",
+    "inheritor": "伏兆娥等"
+  },
+  {
+    "name": "地毯织造技艺",
+    "category": "传统技艺",
+    "english_name": "Handmade Wool Felt Making",
+    "pinyin": "dì tǎn zhī zào jì yì",
+    "origin": "中卫市",
+    "description": "宁夏手工毯织造技艺包括选毛、开毛、洗毛、合毛、纺、染毛纱，绘图、织毯、平毯、剪片、洗毯、投沟、整修等工序。宁夏手工毯选材精良，厚实耐用，具有保暖、隔音、装饰等功能，纹样、构图、配色等方面蕴含着丰富的历史文化信息，是民族文化融合的典型见证",
+    "inheritor": "李玉坤"
+  },
+  {
+    "name": "回族盖碗八宝茶",
+    "category": "其他",
+    "english_name": "Hui Eight-Treasure Gaiwan Tea",
+    "pinyin": "huí zú gài wǎn bā bǎo chá",
+    "origin": "吴忠市",
+    "description": "盖碗茶配料以八宝茶为主，由绿茶、白糖、冰糖、红枣、桂圆、枸杞、芝麻、葡萄干等配成。：马金花等",
+    "inheritor": "马金花等"
+  },
+  {
+    "name": "秦腔",
+    "category": "传统戏剧",
+    "english_name": "Qin Opera",
+    "pinyin": "qín qiāng",
+    "origin": "宁夏",
+    "description": "宁夏秦腔在传承陕西秦腔演艺程式的基础上，保留着表演形式的粗狂豪放，慷慨激昂。杜安吉等",
+    "inheritor": "杜安吉等"
+  },
+  {
+    "name": "回族民间器乐",
+    "category": "其他",
+    "english_name": "Hui Folk Instrument",
+    "pinyin": "huí zú mín jiān qì yuè",
+    "origin": "宁夏",
+    "description": "宁夏回族在长期的生活实践和文化活动中，传承了宁夏古代乐器和西北边塞乐器及其音乐，并将之逐步发展为独具特色的回族民间乐器，例如泥哇呜、咪咪、口弦，宁夏",
+    "inheritor": "马兰花等"
+  },
+  {
+    "name": "传统面食制作技艺",
+    "category": "传统技艺",
+    "english_name": "Traditional Pastry Making Craft",
+    "pinyin": "chuán tǒng miàn shí zhì zuò jì yì",
+    "origin": "中宁县",
+    "description": "制作时将面粉、蒿面子和碱水按照一定比例掺和，通过和、揉、醒、擀、晾、叠、切工序形成蒿子面条",
+    "inheritor": "于振玲"
+  },
+  {
+    "name": "宁夏手抓羊肉制作技艺",
+    "category": "传统技艺",
+    "english_name": "Hand-Grasped Lamb",
+    "pinyin": "níng xià shǒu zhuā yáng ròu zhì zuò jì yì",
+    "origin": "吴忠市",
+    "description": "宁夏羊肉膘肥肉嫩，肉质纤维少且细腻，含有丰富的蛋白质及多种微量元素，用于制作手抓羊肉的大多为羯羊，以羯羊羔最佳，羊肉一般带骨，多切成条形或块状，因直接用手抓食而得名",
+    "inheritor": "宁夏马国强"
+  },
+  {
+    "name": "滩羊皮鞣制工艺",
+    "category": "传统技艺",
+    "english_name": "",
+    "pinyin": "tān yáng pí róu zhì gōng yì",
+    "origin": "宁夏",
+    "description": "精细手工加工后的二毛皮皮板薄如厚纸，质地坚韧、柔软丰匀，色泽晶莹的毛穗，弯曲柔软，波浪有“九道弯”之赞。丁和平等",
+    "inheritor": "丁和平等"
+  },
+  {
+    "name": "建筑彩绘",
+    "category": "传统美术",
+    "english_name": "",
+    "pinyin": "jiàn zhù cǎi huì",
+    "origin": "宁夏",
+    "description": "中卫建筑彩绘内容丰富，名目繁多，分为旋子彩画、和玺彩画和苏式彩画三大类型，主要工序为扎封刷底油、批灰打底、梁坊包布、绘图放样、沥粉彩画、晕色涂刷等。中卫",
+    "inheritor": "陈进德"
+  },
+  {
+    "name": "酿醋技艺",
+    "category": "传统技艺",
+    "english_name": "",
+    "pinyin": "niàng cù jì yì",
+    "origin": "吴忠市",
+    "description": "采用吊曲酿造老醋，将一定比例的醋糟与麸皮混合装入袋中压实吊挂，自然发酵7-8个月，即制吊曲，再将黄豆、玉米、高粱等原料混合后去杂、蒸煮，加入吊曲，封缸发酵香糟。 强海峰等",
+    "inheritor": "强海峰等"
+  },
+  {
+    "name": "固原传统建筑营造技艺",
+    "category": "传统技艺",
+    "english_name": "",
+    "pinyin": "gù yuán chuán tǒng jiàn zhù yíng zào jì yì",
+    "origin": "固原市",
+    "description": "固原传统建筑以土、木、砖、瓦、草为主要材料，采用北方传统匠作法，营造流程包括选址、动土、打胡墼、砌墙、立木、铺瓦、抹泥等。建造者是以木匠领衔，集土、砖、瓦匠等工种于一体的建筑工匠群体",
+    "inheritor": "马振仁"
+  },
+  {
+    "name": "中医传统制剂方法",
+    "category": "传统医药",
+    "english_name": "",
+    "pinyin": "zhōng yī chuán tǒng zhì jì fāng fǎ",
+    "origin": "吴忠市",
+    "description": "该技艺丰富了中国医学关于优生优育的诊疗思路及治疗手段，在优生优育方面解决了众多患者病痛，年门诊量4万余人次；在卫生防疫、预防疑难病方面亦成效显著，获得了良好声誉，凸显了其社会功能，具有较高的历史、文化和科研价值",
+    "inheritor": "马骥"
+  },
+  {
+    "name": "回族医药",
+    "category": "传统医药",
+    "english_name": "",
+    "pinyin": "huí zú yī yào",
+    "origin": "银川市",
+    "description": "回族汤瓶八诊疗法包括头诊、耳诊、面诊、手诊、脚诊、骨诊、脉诊、气诊八种诊疗方法",
+    "inheritor": "杨华祥"
+  },
+  {
+    "name": "回族医药",
+    "category": "传统医药",
+    "english_name": "",
+    "pinyin": "huí zú yī yào",
+    "origin": "利通区",
+    "description": "是以“不开刀、不打石膏”为核心理念的传统骨伤治疗技艺。该疗法集手法、药物、固定于一体，具有无创伤、疗效显著、费用低廉的特点，是融合了回族医药智慧与中医正骨精髓的独特医疗实践",
+    "inheritor": "张宝玉"
+  },
+  {
+    "name": "固原李氏针灸",
+    "category": "传统医药",
+    "english_name": "Guyuan Acupuncture",
+    "pinyin": "gù yuán lǐ shì zhēn jiǔ",
+    "origin": "固原市",
+    "description": "固原针灸以皇甫谧针灸特色为基础，结合现代医学理论，形成了独特的中医针灸体系",
+    "inheritor": "李征"
+  },
+  {
+    "name": "陈氏回族医技十法",
+    "category": "传统医药",
+    "english_name": "",
+    "pinyin": "chén shì huí zú yī jì shí fǎ",
+    "origin": "吴忠市",
+    "description": "陈氏回族医技十法是以回族医药学为核心的传统外治疗法体系，包含熏、敷、吹、涂、抹、点、刺、拔、挑、捏十种特色医技",
+    "inheritor": "陈卫川"
+  },
+  {
+    "name": "春节",
+    "category": "民俗",
+    "english_name": "",
+    "pinyin": "chūn jié",
+    "origin": "西吉县",
+    "description": "后世民间出现扮装春官的说唱艺人在农村走家串户表演，为百姓送上二十四节气表和祝福吉祥的送春活动，形成一种劝农祈福的“春官送春”习俗。随着时代的变迁，春节期间在社火中由春官说春官词、表演春官词的活动在民间广泛流传",
+    "inheritor": "胥劲军等"
+  },
+  {
+    "name": "民间信俗",
+    "category": "民俗",
+    "english_name": "",
+    "pinyin": "mín jiān xìn sú",
+    "origin": "同心县",
+    "description": "是一项融宗教与民俗为一体，旨在祈福求雨、祛病消灾的朝山活动仪式。该活动以水为核心主旨，因水而兴，为水而聚，他们以赶庙会的形式，通过烧香敬神，表达祈福求雨、祈求平安吉祥的美好心愿，反映了干旱山区人民对甘霖的期盼以及对美好生活的向往",
+    "inheritor": "张庆明"
+  },
+  {
+    "name": "抬阁",
+    "category": "民俗",
+    "english_name": "Lifting the pavilion (core, iron branch, floating color)",
+    "pinyin": "tái gé",
+    "origin": "隆德县",
+    "description": "指民间迎神赛会中的传统游艺项目，木制小阁内表演者（通常2-3人）被抬着游行",
+    "inheritor": "张国勤"
+  },
+  {
+    "name": "回族踏脚",
+    "category": "传统舞蹈",
+    "english_name": "Tajiao (Hui Folk Dance-Style Martial Art",
+    "pinyin": "huí zú tà jiǎo",
+    "origin": "泾源县",
+    "description": "集体育、文化、竞技、健身于一体，规则强调“只准踏、不准踢、不准动手”，动作包含左右飞转、腾空斜刺等10余种招式‌",
+    "inheritor": "马荣堂等"
+  },
+  {
+    "name": "高跷",
+    "category": "传统舞蹈",
+    "english_name": "Stilt Walking",
+    "pinyin": "gāo qiāo",
+    "origin": "海原县",
+    "description": "该项目以脚踩木质高跷进行戏剧化表演为特色，常在春节社火活动中展现踩跷过桥、跃桌等高难度动作，表演者需穿戴传统戏服并掌握特殊平衡技巧",
+    "inheritor": "-"
+  },
+  {
+    "name": "麻编",
+    "category": "传统技艺",
+    "english_name": "Straw/Cornhusk Weaving",
+    "pinyin": "má biān",
+    "origin": "隆德县",
+    "description": "麻编技艺主要通过麻植物茎皮进行编织，需经过沤麻、捻线、编织、染色等工序制作生活用品 and 工艺品，其核心工艺包括编、结、搓拧、缠、钩、缝等数十道精细工序",
+    "inheritor": "张璟"
+  },
+  {
+    "name": "高马台社火",
+    "category": "传统舞蹈",
+    "english_name": "Gaomatai Shehuo (Folk Festival Performance)",
+    "pinyin": "gāo mǎ tái shè huǒ",
+    "origin": "隆德县",
+    "description": "其包容了表演、造型、语言、彩绘、手工制作等多种艺术类型，是用建筑材料制成框架，再配以人物造型而成。高台马社火的人物装扮装到车上和高台融为一体，称为“高台马社火”",
+    "inheritor": "梁尔敦等"
+  },
+  {
+    "name": "贺兰山根雕技艺",
+    "category": "传统体育、游艺与杂技",
+    "english_name": "",
+    "pinyin": "hè lán shān gēn diāo jì yì",
+    "origin": "宁夏",
+    "description": "该技艺以贺兰山地区特有的天然树根为原料，通过雕刻技法进行艺术创作，其工艺过程强调对自然材料形态的巧妙利用",
+    "inheritor": "何生义等"
+  },
+  {
+    "name": "羊皮筏子",
+    "category": "传统技艺",
+    "english_name": "Sheepskin Raft Making & Navigation",
+    "pinyin": "yáng pí fá zi",
+    "origin": "中卫市",
+    "description": "羊皮筏子俗称排 子，是黄河中上游古代先民运输人员、物资的一种摆渡工具。由山羊皮或牛皮制成的皮囊与木架捆扎而成",
+    "inheritor": "周德南等"
+  },
+  {
+    "name": "民间烙刻画",
+    "category": "传统技艺",
+    "english_name": "Pyrography",
+    "pinyin": "mín jiān lào kè huà",
+    "origin": "红寺堡区",
+    "description": "该项目以烙铁在葫芦表面烫染成画，需把握力度、温度、速度三要素，通过烙铁温度实现色彩自然过渡",
+    "inheritor": "陶瑞珍等"
+  },
+  {
+    "name": "黄河石",
+    "category": "鉴赏艺术",
+    "english_name": "",
+    "pinyin": "huáng hé shí",
+    "origin": "宁夏",
+    "description": "黄河石的观赏价值主要在于其石表色彩花纹的组合变化",
+    "inheritor": "石建武等"
+  },
+  {
+    "name": "麦秆画",
+    "category": "传统美术",
+    "english_name": "Wheat straw painting",
+    "pinyin": "mài gǎn huà",
+    "origin": "宁夏",
+    "description": "麦秆画又称麦草画，麦烫画，是中国传统剪贴画的一种",
+    "inheritor": "田雨鸥"
+  },
+  {
+    "name": "土陶烧制技艺",
+    "category": "传统技艺",
+    "english_name": "",
+    "pinyin": "tǔ táo shāo zhì jì yì",
+    "origin": "灵武市",
+    "description": "土陶在进窑烧制前，要经过选料、破碎、精筛、和泥、烧制、成品、后期处理等多道工艺",
+    "inheritor": "李治明等"
+  },
+  {
+    "name": "中卫浮雕",
+    "category": "传统技艺",
+    "english_name": "Zhongwei Relief Carving",
+    "pinyin": "zhōng wèi fú diāo",
+    "origin": "中卫市",
+    "description": "其工艺融合绘画与雕刻技法，作品线条简练、构图饱满，具有浓厚的地方特色",
+    "inheritor": "董福宁"
+  },
+  {
+    "name": "糖画",
+    "category": "传统技艺",
+    "english_name": "Sugar Painting",
+    "pinyin": "táng huà",
+    "origin": "银川市",
+    "description": "宁夏糖画以糖液为原料，艺人用铜勺在铁板快速绘制龙、凤、鱼等吉祥图案，作品兼具观赏性和食用性",
+    "inheritor": "黄毓等"
+  },
+  {
+    "name": "回族赶木球",
+    "category": "其他",
+    "english_name": "Hui Ethnic Wooden Ball Game",
+    "pinyin": "huí zú gǎn mù qiú",
+    "origin": "泾源县",
+    "description": "最初参与者自制木头棒棒进行对抗，被称为“赶牧球”或“赶木球”，以进球多者为胜",
+    "inheritor": "陈学琪等"
+  },
+  {
+    "name": "枸杞膏制作技艺",
+    "category": "传统技艺",
+    "english_name": "Wolfberry Paste Making Craft",
+    "pinyin": "gǒu qǐ gāo zhì zuò jì yì",
+    "origin": "中宁县",
+    "description": "该技艺以中宁枸杞为核心原料，通过传统熬制方法提取有效成分，形成具有药用价值的浓缩膏体",
+    "inheritor": "张超义等"
+  },
+  {
+    "name": "麦芽糖制作技艺",
+    "category": "传统技艺",
+    "english_name": "Malt Sugar Making Craft",
+    "pinyin": "mài yá táng zhì zuò jì yì",
+    "origin": "固原市",
+    "description": "以大米、大麦为原料，通过发酵、熬煮、成型等工序制成，具有干硬甜脆、豆香浓郁的特点，富含蛋白质、维生素及矿物质",
+    "inheritor": "马玉良"
+  },
+  {
+    "name": "舞龙",
+    "category": "传统舞蹈",
+    "english_name": "Dragon Dance",
+    "pinyin": "wǔ lóng",
+    "origin": "青铜峡市",
+    "description": "表演通常由9-12名舞者协作完成，通过龙身起伏、穿腾等动作组合，表现龙的灵动姿态",
+    "inheritor": "王文旭等"
+  }
+]
