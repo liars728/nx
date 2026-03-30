@@ -90,14 +90,14 @@
         }
     </style>
 </head>
-<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-white bg-[#fcf9f3]">
+<body class="bg-background text-on-surface font-body text-[17px] selection:bg-primary-container selection:text-white bg-[#fcf9f3]">
 <main class="max-w-screen-2xl mx-auto px-8 pt-12 pb-20">
     <!-- Title Row -->
     <div class="flex justify-between items-center mb-12">
         <div class="text-3xl font-bold text-[#6c0f0d] font-headline">宁夏非遗术语库</div>
         <button id="showFactBtn" onclick="toggleFact()" class="hidden text-xs font-label uppercase tracking-widest text-secondary flex items-center gap-2 hover:text-primary transition-colors">
             <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
-            显示非遗小知识
+            显示非遗冷知识
         </button>
     </div>
 
@@ -117,7 +117,7 @@
             <div class="flex justify-between items-start mb-4">
                 <span class="text-xs font-label uppercase tracking-widest text-secondary flex items-center gap-2">
                     <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
-                    非遗小知识
+                    非遗冷知识
                 </span>
                 <button onclick="refreshFact()" class="text-tertiary hover:rotate-180 transition-transform duration-500">
                     <span class="material-symbols-outlined text-sm">refresh</span>
@@ -158,16 +158,16 @@
     <!-- Data Grid (Table) -->
     <div class="bg-surface-container-lowest overflow-hidden border border-outline-variant/10 rounded-sm">
         <div class="overflow-x-auto">
-            <table class="w-full text-left border-collapse">
+            <table class="w-full text-left border-collapse table-fixed">
                 <thead class="bg-surface-container-low border-b border-outline-variant/10">
                     <tr>
-                        <th class="px-4 py-4 font-label text-xs uppercase tracking-tighter text-secondary whitespace-nowrap w-24">类别</th>
-                        <th class="px-4 py-4 font-label text-xs uppercase tracking-tighter text-secondary whitespace-nowrap w-48">中文名称</th>
-                        <th class="px-4 py-4 font-label text-xs uppercase tracking-tighter text-secondary whitespace-nowrap w-32">传承人</th>
-                        <th class="px-4 py-4 font-label text-xs uppercase tracking-tighter text-secondary whitespace-nowrap">English Name</th>
-                        <th class="px-4 py-4 font-label text-xs uppercase tracking-tighter text-secondary whitespace-nowrap">拼音</th>
-                        <th class="px-4 py-4 font-label text-xs uppercase tracking-tighter text-secondary whitespace-nowrap w-24">发源地</th>
-                        <th class="px-4 py-4 font-label text-xs uppercase tracking-tighter text-secondary w-2/5">简介</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-20">类别</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-40">中文名称</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-32">传承人</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-56">English Name</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-40">拼音</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-20">发源地</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-[44%]">简介</th>
                     </tr>
                 </thead>
                 <tbody id="tableBody" class="divide-y divide-outline-variant/10">
@@ -264,7 +264,7 @@
     "english_name": "Ningxia Xiaoqu Folk Art",
     "pinyin": "níng xià xiǎo qǔ",
     "origin": "银川市",
-    "description": ": Oral Traditions  Performing Arts 宁夏小曲是在宁夏回族自治区以及永宁县、贺兰县等地汉族、回族、满族等各族民众中流传的曲艺表演形式，俗称“小曲子”，又称“宁夏说书”。 徐明智等",
+    "description": "宁夏小曲是在宁夏回族自治区以及永宁县、贺兰县等地汉族、回族、满族等各族民众中流传的曲艺表演形式，俗称“小曲子”，又称“宁夏说书”。徐明智等",
     "inheritor": "徐明智等"
   },
   {
@@ -372,7 +372,7 @@
     "english_name": "Hui Folk Instrument",
     "pinyin": "huí zú mín jiān qì yuè",
     "origin": "宁夏",
-    "description": "宁夏回族在长期的生活实践 and 文化活动中，传承了宁夏古代乐器 and 西北边塞乐器及其音乐，并将之逐步发展为独具特色的回族民间乐器，例如泥哇呜、咪咪、口弦，宁夏",
+    "description": "宁夏回族在长期的生活实践和文化活动中，传承了宁夏古代乐器和西北边塞乐器及其音乐，并将之逐步发展为独具特色的回族民间乐器，例如泥哇呜、咪咪、口弦。宁夏",
     "inheritor": "马兰花等"
   },
   {
@@ -381,13 +381,13 @@
     "english_name": "Traditional Pastry Making Craft",
     "pinyin": "chuán tǒng miàn shí zhì zuò jì yì",
     "origin": "中宁县",
-    "description": "制作时将面粉、蒿面子 and 碱水按照一定比例掺和，通过和、揉、醒、擀、晾、叠、切工序形成蒿子面条",
+    "description": "制作时将面粉、蒿面子和碱水按照一定比例掺和，通过和、揉、醒、擀、晾、叠、切工序形成蒿子面条",
     "inheritor": "于振玲"
   },
   {
     "name": "宁夏手抓羊肉制作技艺",
     "category": "传统技艺",
-    "english_name": "Hand-Grasped Lamb",
+    "english_name": "Handmade Lamb Cuisine (Ningxia Hand-Grasped Lamb)",
     "pinyin": "níng xià shǒu zhuā yáng ròu zhì zuò jì yì",
     "origin": "吴忠市",
     "description": "宁夏羊肉膘肥肉嫩，肉质纤维少且细腻，含有丰富的蛋白质及多种微量元素，用于制作手抓羊肉的大多为羯羊，以羯羊羔最佳，羊肉一般带骨，多切成条形或块状，因直接用手抓食而得名",
@@ -396,7 +396,7 @@
   {
     "name": "滩羊皮鞣制工艺",
     "category": "传统技艺",
-    "english_name": "",
+    "english_name": "Tannery of Tan Sheepskin",
     "pinyin": "tān yáng pí róu zhì gōng yì",
     "origin": "宁夏",
     "description": "精细手工加工后的二毛皮皮板薄如厚纸，质地坚韧、柔软丰匀，色泽晶莹的毛穗，弯曲柔软，波浪有“九道弯”之赞。丁和平等",
@@ -405,16 +405,16 @@
   {
     "name": "建筑彩绘",
     "category": "传统美术",
-    "english_name": "",
+    "english_name": "Architectural Polychrome Painting",
     "pinyin": "jiàn zhù cǎi huì",
     "origin": "宁夏",
-    "description": "中卫建筑彩绘内容丰富，名目繁多，分为旋子彩画、和玺彩画 and 苏式彩画三大类型，主要工序为扎封刷底油、批灰打底、梁坊包布、绘图放样、沥粉彩画、晕色涂刷等。中卫",
+    "description": "中卫建筑彩绘内容丰富，名目繁多，分为旋子彩画、和玺彩画和苏式彩画三大类型，主要工序为扎封刷底油、批灰打底、梁坊包布、绘图放样、沥粉彩画、晕色涂刷等。中卫",
     "inheritor": "陈进德"
   },
   {
     "name": "酿醋技艺",
     "category": "传统技艺",
-    "english_name": "",
+    "english_name": "Traditional Vinegar-Making Craft",
     "pinyin": "niàng cù jì yì",
     "origin": "吴忠市",
     "description": "采用吊曲酿造老醋，将一定比例的醋糟与麸皮混合装入袋中压实吊挂，自然发酵7-8个月，即制吊曲，再将黄豆、玉米、高粱等原料混合后去杂、蒸煮，加入吊曲，封缸发酵香糟。 强海峰等",
@@ -423,7 +423,7 @@
   {
     "name": "固原传统建筑营造技艺",
     "category": "传统技艺",
-    "english_name": "",
+    "english_name": "Guyuan Traditional Architectural Construction Techniques",
     "pinyin": "gù yuán chuán tǒng jiàn zhù yíng zào jì yì",
     "origin": "固原市",
     "description": "固原传统建筑以土、木、砖、瓦、草为主要材料，采用北方传统匠作法，营造流程包括选址、动土、打胡墼、砌墙、立木、铺瓦、抹泥等。建造者是以木匠领衔，集土、砖、瓦匠等工种于一体的建筑工匠群体",
@@ -432,16 +432,16 @@
   {
     "name": "中医传统制剂方法",
     "category": "传统医药",
-    "english_name": "",
+    "english_name": "Traditional Chinese Medicine Preparation Methods",
     "pinyin": "zhōng yī chuán tǒng zhì jì fāng fǎ",
     "origin": "吴忠市",
-    "description": "该技艺丰富了中国医学关于优生优育的诊疗思路及治疗手段，在优生优育方面解决了众多患者病痛，年门诊量4万余人次；在卫生防疫、预防疑难病方面亦成效显著，获得了良好声誉，凸显了其社会功能，具有较高的历史、文化 and 科研价值",
+    "description": "该技艺丰富了中国医学关于优生优育的诊疗思路及治疗手段，在优生优育方面解决了众多患者病痛，年门诊量4万余人次；在卫生防疫、预防疑难病方面亦成效显著，获得了良好声誉，凸显了其社会功能，具有较高的历史、文化与科研价值",
     "inheritor": "马骥"
   },
   {
     "name": "回族医药",
     "category": "传统医药",
-    "english_name": "",
+    "english_name": "Traditional Hui Medicine",
     "pinyin": "huí zú yī yào",
     "origin": "银川市",
     "description": "回族汤瓶八诊疗法包括头诊、耳诊、面诊、手诊、脚诊、骨诊、脉诊、气诊八种诊疗方法",
@@ -450,7 +450,7 @@
   {
     "name": "回族医药",
     "category": "传统医药",
-    "english_name": "",
+    "english_name": "Traditional Hui Medicine",
     "pinyin": "huí zú yī yào",
     "origin": "利通区",
     "description": "是以“不开刀、不打石膏”为核心理念的传统骨伤治疗技艺。该疗法集手法、药物、固定于一体，具有无创伤、疗效显著、费用低廉的特点，是融合了回族医药智慧与中医正骨精髓的独特医疗实践",
@@ -459,7 +459,7 @@
   {
     "name": "固原李氏针灸",
     "category": "传统医药",
-    "english_name": "Guyuan Acupuncture",
+    "english_name": "Guyuan Li's Acupuncture and Moxibustion",
     "pinyin": "gù yuán lǐ shì zhēn jiǔ",
     "origin": "固原市",
     "description": "固原针灸以皇甫谧针灸特色为基础，结合现代医学理论，形成了独特的中医针灸体系",
@@ -468,7 +468,7 @@
   {
     "name": "陈氏回族医技十法",
     "category": "传统医药",
-    "english_name": "",
+    "english_name": "Chen's Ten Hui Medical Therapies",
     "pinyin": "chén shì huí zú yī jì shí fǎ",
     "origin": "吴忠市",
     "description": "陈氏回族医技十法是以回族医药学为核心的传统外治疗法体系，包含熏、敷、吹、涂、抹、点、刺、拔、挑、捏十种特色医技",
@@ -477,16 +477,16 @@
   {
     "name": "春节",
     "category": "民俗",
-    "english_name": "",
+    "english_name": "Spring Festival",
     "pinyin": "chūn jié",
     "origin": "西吉县",
-    "description": "后世民间出现扮装春官的说唱艺人在农村走家串户表演，为百姓送上二十四节气表 and 祝福吉祥的送春活动，形成一种劝农祈福的“春官送春”习俗。随着时代的变迁，春节期间在社火中由春官说春官词、表演春官词的活动在民间广泛流传",
+    "description": "后世民间出现扮装春官的说唱艺人在农村走家串户表演，为百姓送上二十四节气表和祝福吉祥的送春活动，形成一种劝农祈福的“春官送春”习俗。随着时代的变迁，春节期间在社火中由春官说春官词、表演春官词的活动在民间广泛流传",
     "inheritor": "胥劲军等"
   },
   {
     "name": "民间信俗",
     "category": "民俗",
-    "english_name": "",
+    "english_name": "Folk Beliefs and Customs",
     "pinyin": "mín jiān xìn sú",
     "origin": "同心县",
     "description": "是一项融宗教与民俗为一体，旨在祈福求雨、祛病消灾的朝山活动仪式。该活动以水为核心主旨，因水而兴，为水而聚，他们以赶庙会的形式，通过烧香敬神，表达祈福求雨、祈求平安吉祥的美好心愿，反映了干旱山区人民对甘霖的期盼以及对美好生活的向往",
@@ -495,7 +495,7 @@
   {
     "name": "抬阁",
     "category": "民俗",
-    "english_name": "Lifting the pavilion (core, iron branch, floating color)",
+    "english_name": "Taige (Carried Pavilion Performance)",
     "pinyin": "tái gé",
     "origin": "隆德县",
     "description": "指民间迎神赛会中的传统游艺项目，木制小阁内表演者（通常2-3人）被抬着游行",
@@ -504,7 +504,7 @@
   {
     "name": "回族踏脚",
     "category": "传统舞蹈",
-    "english_name": "Tajiao (Hui Folk Dance-Style Martial Art",
+    "english_name": "Tajiao (Hui Folk Martial Dance)",
     "pinyin": "huí zú tà jiǎo",
     "origin": "泾源县",
     "description": "集体育、文化、竞技、健身于一体，规则强调“只准踏、不准踢、不准动手”，动作包含左右飞转、腾空斜刺等10余种招式‌",
@@ -513,7 +513,7 @@
   {
     "name": "高跷",
     "category": "传统舞蹈",
-    "english_name": "Stilt Walking",
+    "english_name": "Stilts (Chinese Stilt-Walking Performance)",
     "pinyin": "gāo qiāo",
     "origin": "海原县",
     "description": "该项目以脚踩木质高跷进行戏剧化表演为特色，常在春节社火活动中展现踩跷过桥、跃桌等高难度动作，表演者需穿戴传统戏服并掌握特殊平衡技巧",
@@ -522,10 +522,10 @@
   {
     "name": "麻编",
     "category": "传统技艺",
-    "english_name": "Straw/Cornhusk Weaving",
+    "english_name": "Hemp Weaving Craft",
     "pinyin": "má biān",
     "origin": "隆德县",
-    "description": "麻编技艺主要通过麻植物茎皮进行编织，需经过沤麻、捻线、编织、染色等工序制作生活用品 and 工艺品，其核心工艺包括编、结、搓拧、缠、钩、缝等数十道精细工序",
+    "description": "麻编技艺主要通过麻植物茎皮进行编织，需经过沤麻、捻线、编织、染色等工序制作生活用品和工艺品，其核心工艺包括编、结、搓拧、缠、钩、缝等数十道精细工序",
     "inheritor": "张璟"
   },
   {
@@ -534,13 +534,13 @@
     "english_name": "Gaomatai Shehuo (Folk Festival Performance)",
     "pinyin": "gāo mǎ tái shè huǒ",
     "origin": "隆德县",
-    "description": "其包容了表演、造型、语言、彩绘、手工制作等多种艺术类型，是用建筑材料制成框架，再配以人物造型而成。高台马社火的人物装扮装到车上 and 高台融为一体，称为“高台马社火”",
+    "description": "其包容了表演、造型、语言、彩绘、手工制作等多种艺术类型，是用建筑材料制成框架，再配以人物造型而成。高台马社火的人物装扮装到车上和高台融为一体，称为“高台马社火”",
     "inheritor": "梁尔敦等"
   },
   {
     "name": "贺兰山根雕技艺",
     "category": "传统体育、游艺与杂技",
-    "english_name": "",
+    "english_name": "Helan Mountain Root Carving Craft",
     "pinyin": "hè lán shān gēn diāo jì yì",
     "origin": "宁夏",
     "description": "该技艺以贺兰山地区特有的天然树根为原料，通过雕刻技法进行艺术创作，其工艺过程强调对自然材料形态的巧妙利用",
@@ -549,7 +549,7 @@
   {
     "name": "羊皮筏子",
     "category": "传统技艺",
-    "english_name": "Sheepskin Raft Making & Navigation",
+    "english_name": "Sheepskin Raft Making and Navigation",
     "pinyin": "yáng pí fá zi",
     "origin": "中卫市",
     "description": "羊皮筏子俗称排 子，是黄河中上游古代先民运输人员、物资的一种摆渡工具。由山羊皮或牛皮制成的皮囊与木架捆扎而成",
@@ -558,7 +558,7 @@
   {
     "name": "民间烙刻画",
     "category": "传统技艺",
-    "english_name": "Pyrography",
+    "english_name": "Folk Pyrography",
     "pinyin": "mín jiān lào kè huà",
     "origin": "红寺堡区",
     "description": "该项目以烙铁在葫芦表面烫染成画，需把握力度、温度、速度三要素，通过烙铁温度实现色彩自然过渡",
@@ -567,7 +567,7 @@
   {
     "name": "黄河石",
     "category": "鉴赏艺术",
-    "english_name": "",
+    "english_name": "Yellow River Stone Appreciation",
     "pinyin": "huáng hé shí",
     "origin": "宁夏",
     "description": "黄河石的观赏价值主要在于其石表色彩花纹的组合变化",
@@ -576,7 +576,7 @@
   {
     "name": "麦秆画",
     "category": "传统美术",
-    "english_name": "Wheat straw painting",
+    "english_name": "Wheat Straw Painting",
     "pinyin": "mài gǎn huà",
     "origin": "宁夏",
     "description": "麦秆画又称麦草画，麦烫画，是中国传统剪贴画的一种",
@@ -585,7 +585,7 @@
   {
     "name": "土陶烧制技艺",
     "category": "传统技艺",
-    "english_name": "",
+    "english_name": "Earthenware Firing Craft",
     "pinyin": "tǔ táo shāo zhì jì yì",
     "origin": "灵武市",
     "description": "土陶在进窑烧制前，要经过选料、破碎、精筛、和泥、烧制、成品、后期处理等多道工艺",
@@ -633,14 +633,14 @@
     "english_name": "Malt Sugar Making Craft",
     "pinyin": "mài yá táng zhì zuò jì yì",
     "origin": "固原市",
-    "description": "以大米、大麦为原料，通过发酵、熬煮、成型等工序制成，具有干硬甜脆、豆香浓郁的特点，富含蛋白质、维生素 and 矿物质",
+    "description": "以大米、大麦为原料，通过发酵、熬煮、成型等工序制成，具有干硬甜脆、豆香浓郁的特点，富含蛋白质、维生素和矿物质",
     "inheritor": "马玉良"
   },
   {
-    "name": "舞龙",
+    "name": "赵渠舞龙",
     "category": "传统舞蹈",
-    "english_name": "Dragon Dance",
-    "pinyin": "wǔ lóng",
+    "english_name": "Zhaoqu Dragon Dance",
+    "pinyin": "zhào qú wǔ lóng",
     "origin": "青铜峡市",
     "description": "表演通常由9-12名舞者协作完成，通过龙身起伏、穿腾等动作组合，表现龙的灵动姿态",
     "inheritor": "王文旭等"
@@ -649,41 +649,85 @@
 
     const factsMap = {
         "全部": [
-            "贺兰石砚制作技艺已有一千多年的历史，其石材取自贺兰山深处，被称为'朔方瑰宝'。",
-            "回族剪纸常用“锯齿纹”和“月牙纹”，形成独特的装饰风格。",
-            "“花儿”是流传在西北地区的民歌，歌词生动活泼，旋律悠扬嘹亮。",
-            "中宁蒿子面制作技艺中，蒿子具有凉血、平肝、解暑等功效。",
-            "羊皮筏子是黄河上最古老的运输工具，由完整的羊皮充气后捆扎在木架上而成。"
+            "宁夏手抓羊肉的关键不在“手抓”，而在选用3-6个月盐池滩羊羯羊，肉质奶香明显、膻味轻。",
+            "传统手抓羊肉做法只加盐和清水，靠食材本味制胜，是典型“减法烹饪”。",
+            "滩羊皮又称“二毛皮”，毛穗常见“九道弯”，轻抖即散，蓬松如云。",
+            "传统滩羊皮鞣制常以酸牛奶、黄米、盐反复揉搓发酵，皮革柔韧耐用。",
+            "宁夏传统酿醋常用本地糜子，醋香柔和，风味谱系与高粱醋、糯米醋不同。",
+            "许多老醋沿用本地陶缸发酵，老缸越用越“养缸”，香气层次更稳定。",
+            "固原传统营造常将芨芨草与黄土夯筑入墙体，兼具保温与抗盐碱能力。",
+            "固原传统木作大量采用榫卯，不依赖钉件，体现北方匠作结构智慧。",
+            "土陶常用黄河澄泥，成器透气性好，适合储醋和存粮。",
+            "传统土陶多为手工成型，部分窑口使用枣木烧制，器物带独特窑香。",
+            "传统枸杞膏强调慢火久熬，通常需长时搅拌防糊，工序强依赖手工经验。",
+            "麦芽糖传统拉糖需反复拉扯增白增酥，温度与手速共同决定口感。",
+            "宁夏中医传统制剂常结合沙棘、锁阳、黄芪等道地药材。",
+            "传统手工制丸讲究“匀、圆、紧”，靠手感控制药丸大小和致密度。",
+            "回族医药部分疗法与阿拉伯医学传统存在历史交流脉络。",
+            "回族医药中的“香药”实践兼具驱虫与安神功能，体现芳香疗法特点。",
+            "固原李氏针灸包含火针等特色手法，对操作者火候与进针节奏要求极高。",
+            "陈氏回族医技十法重视外治，体现“少服药、重手法”的民间医疗经验。",
+            "宁夏部分地区春节保留“跳火堆”习俗，寓意祛晦迎新、来年红火。",
+            "民间信俗与黄河水文化联系紧密，常见行前祈安、敬水祈福等仪式。",
+            "抬阁通过隐藏支架与服装结构制造“凌空”观感，是高辨识度巡游表演。",
+            "回族踏脚兼具舞蹈与武术属性，早期具有明显防身训练功能。",
+            "宁夏高跷强调高空平衡与队形协作，传统社火中常见高难度组合动作。",
+            "高马台社火人物装扮与戏曲角色系统高度关联，属“活态戏曲”表达。",
+            "回族赶木球常被视作具有民间曲棍球特征的传统体育活动。",
+            "赵渠舞龙龙体常更短更轻，适应西北风环境下的控龙节奏。",
+            "建筑彩绘常用矿物颜料，石青石绿等色层耐久性高。",
+            "麦秆画依赖烫温控制色阶，不上颜料也可形成明暗层次。",
+            "中卫浮雕传统上常见于门楼、影壁等建筑构件，题材富生活性。",
+            "糖画器具中铜勺流口尺寸直接决定线条粗细与收笔稳定性。",
+            "麻编源于生产生活器具制作，后发展为兼具实用和审美的工艺门类。",
+            "贺兰山根雕重“借形”，核心在顺应天然根形而非过度雕琢。",
+            "羊皮筏子制作需多张鞣制皮囊与木架协同，兼具材料学与水工经验。",
+            "民间烙刻画以温度塑形与控色，属于“无颜料成像”的火工艺术。",
+            "黄河石观赏价值来自天然纹理与象形意趣，被视作“黄河写意”。"
         ],
         "传统技艺": [
-            "贺兰石砚制作技艺已有一千多年的历史，其石材取自贺兰山深处，被称为'朔方瑰宝'。",
-            "中宁蒿子面制作技艺中，蒿子具有凉血、平肝、解暑等功效。",
-            "羊皮筏子是黄河上最古老的运输工具，由完整的羊皮充气后捆扎在木架上而成。",
-            "滩羊皮鞣制工艺制作出的二毛皮皮板薄如厚纸，质地坚韧。"
+            "宁夏手抓羊肉的关键不在“手抓”，而在选用3-6个月盐池滩羊羯羊。",
+            "传统手抓羊肉做法只加盐和清水，靠食材本味制胜。",
+            "滩羊皮常见“九道弯”毛穗特征，是其高辨识度工艺材料属性。",
+            "传统滩羊皮鞣制可通过天然发酵体系实现柔韧耐用。",
+            "宁夏传统醋常用糜子与陶缸发酵，形成柔和米香。",
+            "固原传统建筑墙体兼顾保温与抗盐碱，适配西北环境。",
+            "土陶常用黄河澄泥，透气性与储存适配性突出。",
+            "枸杞膏工艺强调慢熬与连续搅拌，工序容错率低。",
+            "麦芽糖拉糖通过高频拉扯引气增白，形成酥脆口感。",
+            "羊皮筏子是黄河流域典型传统水运技艺。",
+            "麻编体现纤维处理与编结结构的双重工艺逻辑。",
+            "贺兰山根雕重视“因材施艺”的创作路径。"
         ],
         "传统美术": [
-            "回族剪纸常用“锯齿纹”和“月牙纹”，形成独特的装饰风格。",
-            "宁夏刺绣施针、用线、配色不拘一格，既讲求实用，又富于美感。",
-            "固原砖雕是从汉代画像石演变而来，题材广泛，形态各异。"
+            "建筑彩绘图案兼具装饰与吉祥语义，是传统建筑视觉语言的一部分。",
+            "麦秆画通过烫制温差形成色调变化，工艺辨识度高。",
+            "中卫浮雕常以地方生活场景为题材，兼具记录与审美功能。",
+            "糖画在宁夏常融入滩羊、枸杞等地域符号。",
+            "民间烙刻画以烙铁直接成像，依赖手稳与温控。",
+            "黄河石鉴赏强调天然纹理意象，重“天工”之美。"
         ],
         "传统音乐": [
-            "“花儿”是流传在西北地区的民歌，歌词生动活泼，旋律悠扬嘹亮。",
-            "泥哇呜因其用胶泥制成，两孔吹奏出的音调近似“哇”和“呜”而得名。",
-            "“口弦”是宁夏民间流行的一种小型弹拨乐器，主要通过气流 and 节奏表达感情。"
+            "“花儿”在西北多民族社区长期传唱，具有鲜明的地域交流属性。",
+            "泥哇呜由胶泥制成，音色朴拙，是地方民间乐器代表。",
+            "口弦演奏以口型、气流、节奏变化驱动表达。"
         ],
         "民俗": [
-            "回族服饰是回族宗教信仰、生存环境、文化活动的生动写照。",
-            "回族盖碗八宝茶配料丰富，由绿茶、红枣、桂圆、枸杞等配成。",
-            "同心莲花山青苗水会是一项祈福求雨、祛病消灾的朝山活动。"
+            "春节“跳火堆”体现西北地区祈福去晦的节庆表达。",
+            "民间信俗中“心诚重于形式”的观念长期延续。",
+            "抬阁通过结构隐藏实现“悬浮”视觉效果，是庙会经典节目。"
         ],
         "传统舞蹈": [
-            "黄羊钱鞭是集武术与舞蹈于一体，既健体又益智的民间艺术形式。",
-            "回族踏脚规则强调“只准踏、不准踢、不准动手”。",
-            "高跷表演者需穿戴传统戏服并掌握特殊的平衡技巧。"
+            "回族踏脚兼具武术动作与集体舞蹈节奏。",
+            "高跷传统队伍常需集中排练，平衡与配合难度较高。",
+            "高马台社火角色系统与戏曲人物谱系密切相关。",
+            "赵渠舞龙夜间巡游常以龙灯强化视觉表现。"
         ],
         "传统医药": [
-            "回族汤瓶八诊疗法包括头诊、耳诊、面诊等八种诊疗方法。",
-            "固原针灸以皇甫谧针灸特色为基础，形成了独特的中医针灸体系。"
+            "中医传统制剂强调道地药材与手工制剂经验传承。",
+            "回族医药中的香药实践体现民族医药特色。",
+            "固原李氏针灸的火针手法对操作者技术要求极高。",
+            "陈氏回族医技十法突出外治体系的完整性。"
         ]
     };
 
@@ -705,16 +749,16 @@
         tableBody.innerHTML = filtered.map(item => `
             <tr class="hover:bg-surface-container-low/50 transition-colors">
                 <td class="px-4 py-6 whitespace-nowrap">
-                    <span class="bg-surface-container-high px-2 py-1 text-[10px] rounded text-on-surface-variant">${item.category}</span>
+                    <span class="bg-surface-container-high px-2 py-1 text-xs rounded text-on-surface-variant">${item.category}</span>
                 </td>
                 <td class="px-4 py-6 font-headline text-lg font-bold whitespace-nowrap">${item.name}</td>
-                <td class="px-4 py-6 text-sm font-bold text-primary whitespace-nowrap">
+                <td class="px-4 py-6 text-base font-bold text-primary whitespace-nowrap">
                     ${item.inheritor !== '-' ? `<span class="px-2 py-0.5 border border-primary/20 rounded-sm">${item.inheritor}</span>` : '-'}
                 </td>
-                <td class="px-4 py-6 text-sm text-stone-500 italic whitespace-nowrap">${item.english_name || '-'}</td>
-                <td class="px-4 py-6 text-sm font-light whitespace-nowrap">${item.pinyin}</td>
-                <td class="px-4 py-6 text-sm whitespace-nowrap">${item.origin}</td>
-                <td class="px-4 py-6 text-sm leading-relaxed text-on-surface-variant">
+                <td class="px-4 py-6 text-base text-stone-500 italic break-words">${item.english_name || '-'}</td>
+                <td class="px-4 py-6 text-base font-light break-words">${item.pinyin}</td>
+                <td class="px-4 py-6 text-base">${item.origin}</td>
+                <td class="px-4 py-6 text-base leading-relaxed text-on-surface-variant">
                     <div class="line-clamp-2 hover:line-clamp-none transition-all cursor-help" title="${item.description}">
                         ${item.description}
                     </div>
