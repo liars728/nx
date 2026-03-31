@@ -157,17 +157,17 @@
 
     <!-- Data Grid (Table) -->
     <div class="bg-surface-container-lowest overflow-hidden border border-outline-variant/10 rounded-sm">
-        <div class="overflow-x-auto">
-            <table class="w-full text-left border-collapse table-fixed">
+        <div class="overflow-x-auto overscroll-x-contain">
+            <table class="min-w-[1400px] w-full text-left border-collapse">
                 <thead class="bg-surface-container-low border-b border-outline-variant/10">
                     <tr>
-                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-20">类别</th>
-                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-40">中文名称</th>
-                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-32">传承人</th>
-                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-56">English Name</th>
-                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-40">拼音</th>
-                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-20">发源地</th>
-                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-[44%]">简介</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-24">类别</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-56 min-w-[220px]">中文名称</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-44 min-w-[170px]">传承人</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-80 min-w-[300px]">English Name</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-56 min-w-[220px]">拼音</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary whitespace-nowrap w-32 min-w-[120px]">发源地</th>
+                        <th class="px-4 py-4 font-label text-sm uppercase tracking-tighter text-secondary w-[38%] min-w-[420px]">简介</th>
                     </tr>
                 </thead>
                 <tbody id="tableBody" class="divide-y divide-outline-variant/10">
@@ -748,17 +748,17 @@
 
         tableBody.innerHTML = filtered.map(item => `
             <tr class="hover:bg-surface-container-low/50 transition-colors">
-                <td class="px-4 py-6 whitespace-nowrap">
+                <td class="px-4 py-6 whitespace-nowrap w-24">
                     <span class="bg-surface-container-high px-2 py-1 text-xs rounded text-on-surface-variant">${item.category}</span>
                 </td>
-                <td class="px-4 py-6 font-headline text-lg font-bold whitespace-nowrap">${item.name}</td>
-                <td class="px-4 py-6 text-base font-bold text-primary whitespace-nowrap">
+                <td class="px-4 py-6 font-headline text-lg font-bold whitespace-nowrap w-56 min-w-[220px]">${item.name}</td>
+                <td class="px-4 py-6 text-base font-bold text-primary whitespace-nowrap w-44 min-w-[170px]">
                     ${item.inheritor !== '-' ? `<span class="px-2 py-0.5 border border-primary/20 rounded-sm">${item.inheritor}</span>` : '-'}
                 </td>
-                <td class="px-4 py-6 text-base text-stone-500 italic break-words">${item.english_name || '-'}</td>
-                <td class="px-4 py-6 text-base font-light break-words">${item.pinyin}</td>
-                <td class="px-4 py-6 text-base">${item.origin}</td>
-                <td class="px-4 py-6 text-base leading-relaxed text-on-surface-variant">
+                <td class="px-4 py-6 text-base text-stone-500 italic break-words w-80 min-w-[300px]">${item.english_name || '-'}</td>
+                <td class="px-4 py-6 text-base font-light break-words w-56 min-w-[220px]">${item.pinyin}</td>
+                <td class="px-4 py-6 text-base whitespace-nowrap w-32 min-w-[120px]">${item.origin}</td>
+                <td class="px-4 py-6 text-base leading-relaxed text-on-surface-variant min-w-[420px]">
                     <div class="line-clamp-2 hover:line-clamp-none transition-all cursor-help" title="${item.description}">
                         ${item.description}
                     </div>
